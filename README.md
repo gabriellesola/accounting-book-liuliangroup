@@ -1,6 +1,7 @@
 # accounting-book-liuliangroup
 
 ## 简介：
+注意：这是一个测试版本
 大一高级语言程序设计小组作业
 
 ## 题目：
