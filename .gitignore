@@ -1,0 +1,31 @@
+# Compiled files
+*.exe
+*.out
+*.o
+*.obj
+
+# Build directories
+build/
+cmake-build-*/
+
+# Visual Studio
+.vs/
+Debug/
+Release/
+x64/
+x86/
+
+# VS Code personal settings
+.vscode/settings.json
+
+# IDE
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Operating system
+.DS_Store
+Thumbs.db
